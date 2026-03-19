@@ -1,0 +1,117 @@
+.home{
+    background-image: url(../../img/home__bg.jpg);
+    height: 115vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+
+    @media (max-width: 650px) {
+        background-image: url(../../img/home__bg-media.jfif);
+    }
+}
+
+.space{
+
+    &__parent{
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 88vh;
+
+
+        @media (max-width: 900px) {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding-top: 40px;
+        }
+
+        &-content{
+
+            >h4{
+                font-family: $barlowcon;
+                color: #D0D6F9;
+                font-size: 24px;
+                letter-spacing: 4px;
+
+
+                @media (max-width: 900px) {
+                    font-size: 18px;
+                }
+
+                @media (max-width: 400px) {
+                    font-size: 12px;
+                }
+            }
+
+            >h1{
+                color: white;
+                font-family: $bellefair;
+                font-size: 144px;
+                margin: 20px 0;
+
+
+                @media (max-width: 900px) {
+                    font-size: 100px;
+                }
+
+                @media (max-width: 400px) {
+                    font-size: 80px;
+                }
+            }
+
+            >p{
+                font-family: $barlow;
+                color: #D0D6F9;
+                font-size: 20px;
+                width: 530px;
+                line-height: 40px;
+
+
+                @media (max-width: 550px) {
+                    width: 100%;
+                    line-height: 20px;
+                }
+
+                @media (max-width: 900px) {
+                    font-size: 14px;
+                }
+            }
+        }
+
+        &-btn{
+            width: 270px;
+            height: 270px;
+            border: none;
+            border-radius: 50%;
+            color: #0B0D17;
+            font-family: $bellefair;
+            font-size: 30px;
+            letter-spacing: 2px;
+            transition: all .3s ease;
+
+            &:hover{
+                color: #0b0d1769;
+                box-shadow: 0 0 0 50px rgba(255, 255, 255, 0.134);
+                cursor: grab;
+                transform: scale(1.04);
+            }
+
+
+            @media (max-width: 900px) {
+                width: 180px;
+                height: 180px;
+                font-size: 20px;
+            }
+
+            @media (max-width: 400px) {
+                width: 80px;
+                height: 80px;
+                font-size: 12px;
+                margin-bottom: 20px;
+            }
+        }
+    }
+}
